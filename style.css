@@ -1,0 +1,45 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;                  
+  justify-content: center;        
+  align-items: center;            
+  font-family: sans-serif;
+  background-image: url("como-funciona-dolar-dolares-768x432.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: #f0f8ff;     
+  text-align: center;
+}
+
+
+.caixa {
+  background: white;
+  width: 300px;
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+}
+
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #28a745;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s; 
+}
+
+button:hover {
+  background-color: #1e7e34;
+  transform: scale(1.05);
+}
